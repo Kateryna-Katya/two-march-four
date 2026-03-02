@@ -18,186 +18,177 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>
-        <?= $domainTitle ?> — Экспертный консалтинг и стратегии роста
+        <?= $domainTitle ?> — Карьерный апгрейд и стратегии роста
     </title>
-<link rel="icon"
-    href="data:image/svg+xml,%3Csvg width='32' height='32' viewBox='0 0 32 32' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cdefs%3E%3ClinearGradient id='grad' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%23635BFF;stop-opacity:1' /%3E%3Cstop offset='100%25' style='stop-color:%230A2540;stop-opacity:1' /%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M4 16H9L12 6L18 26L21 16H28' stroke='url(%23grad)' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='28' cy='16' r='3' fill='%23635BFF' /%3E%3C/svg%3E"
-    type="image/svg+xml">
+
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect x='20' y='20' width='60' height='60' rx='10' fill='%23EF233C'/><path d='M35 65 L50 35 L65 65' stroke='white' stroke-width='6' fill='none'/></svg>">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Manrope:wght@500;800&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Syne:wght@700;800&display=swap"
         rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
-    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
     <link rel="stylesheet" href="style.css">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 
 <body>
 
-    <header class="header">
-        <div class="container header__container">
-            <a href="./#hero" class="logo">
-                <span class="logo__icon"></span>
-                <span class="logo__text">
-                    <?= $domainTitle ?>
-                </span>
-            </a>
-
+    <header class="header" id="header">
+        <div class="container">
             <nav class="nav">
-                <ul class="nav__list">
-                    <li><a href="./#hero" class="nav__link">Главная</a></li>
-                    <li><a href="./#strategies" class="nav__link">Стратегии</a></li>
-                    <li><a href="./#expertise" class="nav__link">Экспертиза</a></li>
-                    <li><a href="./#insights" class="nav__link">Инсайты</a></li>
-                    <li><a href="./#reviews" class="nav__link">Отзывы</a></li>
+                <a href="./#hero" class="logo">
+                    <span class="logo__dot"></span>
+                    <?= $domainTitle ?>
+                </a>
+
+                <ul class="menu">
+                    <li><a href="./#hero" class="menu__link">Главная</a></li>
+                    <li><a href="./#strategy" class="menu__link">Стратегия</a></li>
+                    <li><a href="./#services" class="menu__link">Услуги</a></li>
+                    <li><a href="./#reviews" class="menu__link">Отзывы</a></li>
+                    <li><a href="./#blog" class="menu__link">Блог</a></li>
                 </ul>
+
+                <a href="./#contact" class="btn btn--header">
+                    <span>Связаться</span>
+                    <i data-lucide="arrow-up-right"></i>
+                </a>
+
+                <button class="burger" aria-label="Menu">
+                    <span></span>
+                </button>
             </nav>
-
-            <a href="./#contact" class="btn btn--outline header__cta">Связаться</a>
-
-            <button class="burger" aria-label="Menu">
-                <span></span>
-            </button>
         </div>
     </header>
 
 <main>
     <section class="pages">
         <div class="container">
-            <h1>Политика конфиденциальности</h1>
+            <h1 data-aos="fade-up">Политика конфиденциальности</h1>
 
-            <p>
-                Политика конфиденциальности распространяется на персональные данные,
-                предоставляемые клиентами <strong><?= $domainTitle ?></strong>, как для оказания различного рода
-                услуг по консалтингу, так и для других взаимодействий в электронном
-                формате, а также при участии клиентов в экспертных программах и акциях, оказывая
-                техническую поддержку и информационное сопровождение.
+            <p data-aos="fade-up" data-aos-delay="100">
+                Настоящая Политика конфиденциальности распространяется на персональные данные,
+                предоставляемые клиентами <strong><?= $domainTitle ?></strong> для реализации стратегий роста на базе инноваций. 
+                Мы обеспечиваем защиту информации как при оказании консалтинговых услуг, так и при использовании 
+                наших AI-инструментов для реальных задач, гарантируя экспертную поддержку на всех этапах взаимодействия.
             </p>
 
-            <p>
-                <strong><?= $domainTitle ?></strong> оставляет за собой право вносить изменения и дополнения
-                в действующие положения Политики конфиденциальности. Эти изменения будут иметь приоритет над текущими
-                положениями. Обратите внимание, что наши услуги могут содержать ссылки на ресурсы третьих лиц, которые имеют свои
-                собственные положения. В таких случаях <strong><?= $domainTitle ?></strong> не несет ответственности за содержание и соблюдение
-                конфиденциальности любой сторонней компании. Предоставляя свои данные, вы даете полное согласие
-                на их обработку способами, предусмотренными настоящей Политикой.
+            <p data-aos="fade-up" data-aos-delay="200">
+                <strong><?= $domainTitle ?></strong> оставляет за собой право обновлять положения Политики в соответствии с изменениями в законодательстве Великобритании (UK GDPR). 
+                Обратите внимание, что наши решения, которые меняют правила игры в карьере, могут содержать ссылки на ресурсы третьих лиц. 
+                В таких случаях <strong><?= $domainTitle ?></strong> не несет ответственности за соблюдение конфиденциальности сторонними компаниями. 
+                Предоставляя свои данные, вы даете полное согласие на их обработку для вашего карьерного апгрейда.
             </p>
 
-            <h2>Порядок сбора, хранения и уничтожения персональных данных</h2>
-            <p>
-                <strong><?= $domainTitle ?></strong> собирает персональные данные только с согласия
-                пользователя и исключительно для предоставления качественных услуг: доступа к платформе,
-                участия в стратегических сессиях, получения аналитических отчетов и внедрения инноваций. Для
-                предотвращения утечки данных мы используем полный комплекс мер информационной безопасности, включая современные протоколы шифрования.
+            <h2 data-aos="fade-up">Порядок сбора, хранения и защиты данных</h2>
+            <p data-aos="fade-up">
+                <strong><?= $domainTitle ?></strong> собирает данные исключительно для предоставления доступа к передовой цифровой инфраструктуре: 
+                участия в стратегических сессиях, получения аналитики и персонализации блога. Для предотвращения утечек мы применяем 
+                современные протоколы шифрования и методики, доказавшие эффективность в ЕС и Великобритании.
             </p>
 
-            <p>
-                Максимальный срок хранения персональных данных составляет 75
-                лет с даты получения информации. В остальных случаях компания хранит данные клиента до
-                завершения своей деятельности или до момента официального отзыва согласия пользователем.
+            <p data-aos="fade-up">
+                Срок хранения данных определяется необходимостью предоставления услуг по карьерному развитию. 
+                Мы храним информацию до завершения профессионального цикла обслуживания или до момента официального отзыва согласия пользователем.
             </p>
 
-            <p>
-                Уничтожение, обезличивание или блокирование данных осуществляется для исключения возможности
-                их дальнейшей обработки, если цель сбора была достигнута или по запросу клиента.
-            </p>
-
-            <p>
-                <strong><?= $domainTitle ?></strong> собирает данные в следующих категориях:
-            </p>
-
-            <h2>Техническая информация:</h2>
-            <ul>
-                <li>время доступа и IP-адрес;</li>
-                <li>источники обращения на интернет-ресурс <strong><?= $fullDomain ?></strong>;</li>
-                <li>Интернет-страницы, посещаемые пользователем;</li>
-                <li>просмотры информационных и рекламных блоков;</li>
-                <li>иная техническая информация, предоставляемая браузером;</li>
-                <li>номер телефона (в случае звонка по контактам, указанным на сайте).</li>
+            <h2 data-aos="fade-up">Категории собираемых данных</h2>
+            
+            <h3 data-aos="fade-up">Техническая информация:</h3>
+            <ul data-aos="fade-up">
+                <li>время доступа, IP-адрес и тип браузера;</li>
+                <li>источники перехода на ресурс <strong><?= $fullDomain ?></strong>;</li>
+                <li>посещаемые страницы и просмотры информационных блоков блога;</li>
+                <li>номер телефона (при использовании кнопок прямой связи на сайте).</li>
             </ul>
 
-            <p>
-                При регистрации или заполнении форм обратной связи мы собираем информацию, 
-                необходимую для аутентификации и персонализации услуг:
+            <h3 data-aos="fade-up">Информация для персонализации стратегий:</h3>
+            <p data-aos="fade-up">
+                При заполнении форм на бесплатную консультацию по всем вопросам мы собираем:
             </p>
-            <ul>
+            <ul data-aos="fade-up">
                 <li>имя пользователя;</li>
-                <li>e-mail и номер телефона для оперативной связи;</li>
+                <li>контактный e-mail и номер телефона (формат Великобритании);</li>
+                <li>сведения о запросах, отправленных через интерактивные формы сайта.</li>
             </ul>
 
-            <h2>Информация о действиях пользователя:</h2>
-            <ul>
-                <li>информация о соглашениях и контрактах между клиентом и <strong><?= $domainTitle ?></strong>;</li>
-                <li>данные о запросах, отправленных через формы на сайте;</li>
-                <li>сведения о полученных консультациях и пройденных программах;</li>
-                <li>произведенные платежи и иная финансовая информация, предусмотренная действующим законодательством ЕС.</li>
+            <h2 data-aos="fade-up">Цели обработки данных</h2>
+            <ul data-aos="fade-up">
+                <li>предоставление экспертной поддержки и доступа к инструментам карьерного роста;</li>
+                <li>информирование о новых материалах, практиках, применимых уже сегодня, и закрытых программах;</li>
+                <li>анализ пользовательского опыта для улучшения консалтинговой платформы;</li>
+                <li>обеспечение быстрой и легкой адаптации сервисов под ваши задачи.</li>
             </ul>
 
-            <h2>Цели обработки персональных данных клиентов:</h2>
-            <ul>
-                <li>предоставление консалтинговых услуг и доступа к аналитической платформе;</li>
-                <li>учет пожеланий при разработке новых технологических решений;</li>
-                <li>информирование об акциях, скидках и новых материалах в блоге через e-mail;</li>
-                <li>обеспечение качественной экспертной поддержки.</li>
+            <h2 data-aos="fade-up">Передача данных третьим лицам</h2>
+            <p data-aos="fade-up">
+                <strong><?= $domainTitle ?></strong> не передает данные клиентов сторонним организациям, за исключением:
+            </p>
+            <ul data-aos="fade-up">
+                <li>получения явного согласия пользователя для совместных партнерских программ в UK;</li>
+                <li>требований компетентных органов Великобритании в рамках действующего законодательства;</li>
+                <li>обеспечения работы технических сервисов (например, Three.js визуализаций).</li>
             </ul>
 
-            <h2>
-                <strong><?= $domainTitle ?></strong> не предоставляет данные клиентов третьим лицам, за исключением:
-            </h2>
-            <ul>
-                <li>получения прямого согласия пользователя на такую передачу;</li>
-                <li>по требованию компетентных органов Германии в соответствии с законодательством;</li>
-                <li>случаев стратегического слияния или поглощения компании.</li>
-            </ul>
-
-            <h2>Использование файлов cookie и точечных маркеров</h2>
-            <p>
-                Файлы cookie позволяют нам анализировать трафик и сохранять ваши предпочтения (например, настройки региона Германия), 
-                чтобы сделать использование <strong><?= $fullDomain ?></strong> максимально эффективным. Точечные маркеры 
-                используются для статистического анализа посещений. Вы можете в любое время отключить Cookies в настройках своего браузера.
+            <h2 data-aos="fade-up">Файлы cookie и аналитика</h2>
+            <p data-aos="fade-up">
+                Мы используем файлы cookie, чтобы запомнить ваши предпочтения (например, настройки региона Лондон) 
+                и сделать использование <strong><?= $fullDomain ?></strong> максимально эффективным. Это позволяет нам предлагать контент, 
+                который работает на вас. Вы можете отключить Cookies в настройках браузера в любой момент.
             </p>
 
-            <h2>Права пользователя в отношении персональных данных</h2>
-            <p>
-                Если вы хотите отредактировать свои данные или полностью прекратить их обработку в соответствии с нормами GDPR, 
-                пожалуйста, свяжитесь с командой <strong><?= $domainTitle ?></strong> по адресу: 
-                <a href="mailto:hello@<?= $fullDomain ?>">hello@<?= $fullDomain ?></a>.
+            <h2 data-aos="fade-up">Ваши права (UK GDPR)</h2>
+            <p data-aos="fade-up">
+                Вы имеете право на доступ, исправление или полное удаление своих данных из нашей системы. 
+                Для реализации этих прав, пожалуйста, свяжитесь с командой <strong><?= $domainTitle ?></strong> по адресу: 
+                <br>
+                <a href="mailto:support@<?= $fullDomain ?>" class="contact-link">support@<?= $fullDomain ?></a>
             </p>
+
+            <div class="pages-footer" style="margin-top: 50px; padding-top: 30px; border-top: 1px solid rgba(0,0,0,0.05);" data-aos="fade-in">
+                <p style="font-size: 0.9rem; opacity: 0.7;">
+                    Последнее обновление: Март 2026<br>
+                    <?= $domainTitle ?> — Постройте карьеру, которая работает на вас.<br>
+                    10 Margaret St, London, W1W 8RL, United Kingdom
+                </p>
+            </div>
         </div>
     </section>
 </main>
 
 
 
-
-     <footer class="footer">
-        <div class="container footer__grid">
-            <div class="footer__col">
-                <a href="./#hero" class="logo footer__logo">
-                    <span class="logo__icon"></span>
-                    <span class="logo__text">
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col">
+                    <a href="./#hero" class="logo logo--footer">
+                        <span class="logo__dot"></span>
                         <?= $domainTitle ?>
-                    </span>
-                </a>
-                <p class="footer__description">Технологии нового поколения для вашего бизнеса. Переосмыслите подход к
-                    развитию вместе с экспертной поддержкой.</p>
-            </div>
+                    </a>
+                    <p class="footer__text">
+                        Технологии нового поколения для вашего профессионального роста. Решения, которые меняют правила
+                        игры в вашей карьере.
+                    </p>
+                </div>
 
-            <div class="footer__col">
-                <h4 class="footer__title">Навигация</h4>
-                <ul class="footer__links">
-                    <li><a href="./#hero">Главная</a></li>
-                    <li><a href="./#strategies">Стратегии</a></li>
-                    <li><a href="./#expertise">Экспертиза</a></li>
-                    <li><a href="./#insights">Инсайты</a></li>
-                </ul>
-            </div>
+                <div class="footer__col">
+                    <h4 class="footer__title">Навигация</h4>
+                    <ul class="footer__links">
+                        <li><a href="./#strategy">Стратегия</a></li>
+                        <li><a href="./#services">Услуги</a></li>
+                        <li><a href="./#reviews">Отзывы</a></li>
+                        <li><a href="./#blog">Блог</a></li>
+                    </ul>
+                </div>
 
-            <div class="footer__col">
-                <h4 class="footer__title">Документы</h4>
-                <ul class="footer__links">
+                <div class="footer__col">
+                    <h4 class="footer__title">Документы</h4>
+                    <ul class="footer__links">
                     <li><a href="./privacy.php">Privacy Policy</a></li>
                     <li><a href="./cookies.php">Cookie Policy</a></li>
                     <li><a href="./terms.php">Terms of Service</a></li>
@@ -205,51 +196,60 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
                     <li><a href="./disclaimer.php">Disclaimer</a></li>
                     <li><a href="./contact.php">Contact Us</a></li>
                     <li><a href="./personal-data-policy.php">Data Policy</a></li>
-                </ul>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <h4 class="footer__title">Контакты</h4>
+                    <ul class="footer__contact">
+                        <li>
+                            <i data-lucide="phone"></i>
+                            <a href="tel:+442066173059">+44 20 6617 3059</a>
+                        </li>
+                        <li>
+                            <i data-lucide="mail"></i>
+                            <a href="mailto:hello@<?= $fullDomain ?>">hello@
+                                <?= $fullDomain ?>
+                            </a>
+                        </li>
+                        <li>
+                            <i data-lucide="map-pin"></i>
+                            <span>10 Margaret St, London, W1W 8RL, UK</span>
+                        </li>
+                    </ul>
+                </div>
             </div>
 
-            <div class="footer__col">
-                <h4 class="footer__title">Контакты</h4>
-                <ul class="footer__contact">
-                    <li><i data-lucide="phone" class="icon-sm"></i> +390697639457</li>
-                    <li><i data-lucide="mail" class="icon-sm"></i> hello@
-                        <?= $fullDomain ?>
-                    </li>
-                    <li><i data-lucide="map-pin" class="icon-sm"></i> Kurfürstendamm 21, 10719 Berlin, Germany</li>
-                </ul>
+            <div class="footer__bottom">
+                <p>&copy; 2026
+                    <?= $domainTitle ?>. Все права защищены. Платформа уже доступна в Европе.
+                </p>
             </div>
-        </div>
-        <div class="container footer__bottom">
-            <p>&copy; 2026
-                <?= $domainTitle ?>. Все права защищены. Предложение активно только в странах ЕС.
-            </p>
         </div>
     </footer>
-<div class="mobile-menu">
-    <button class="mobile-menu__close"><i data-lucide="x"></i></button>
-    <ul class="mobile-menu__list">
-        <li><a href="./#hero" class="mobile-menu__link">Главная</a></li>
-        <li><a href="./#strategies" class="mobile-menu__link">Стратегии</a></li>
-        <li><a href="./#expertise" class="mobile-menu__link">Экспертиза</a></li>
-        <li><a href="./#insights" class="mobile-menu__link">Инсайты</a></li>
-        <li><a href="./#reviews" class="mobile-menu__link">Отзывы</a></li>
-        <li><a href="./#contact" class="btn btn--primary">Связаться</a></li>
-    </ul>
+<div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu__inner">
+        <ul class="mobile-menu__list">
+            <li><a href="./#hero" class="mobile-menu__link">Главная</a></li>
+            <li><a href="./#strategy" class="mobile-menu__link">Стратегия</a></li>
+            <li><a href="./#services" class="mobile-menu__link">Услуги</a></li>
+            <li><a href="./#reviews" class="mobile-menu__link">Отзывы</a></li>
+            <li><a href="./#blog" class="mobile-menu__link">Блог</a></li>
+            <li><a href="./#contact" class="mobile-menu__link mobile-menu__link--btn">Связаться</a></li>
+        </ul>
+    </div>
 </div>
 
-<div id="cookie-popup" class="cookie-popup">
+<div class="cookie-popup" id="cookie-popup">
     <div class="cookie-popup__content">
         <p>Этот сайт использует cookies для улучшения работы. Подробнее — в нашей <a href="./cookies.php">Cookie
                 политике</a>.</p>
-        <button id="cookie-accept" class="btn btn--accent-sm">Принять</button>
+        <button class="btn btn--primary btn--sm" id="cookie-accept">Принять</button>
     </div>
 </div>
-<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-    <script type="module" src="script.js"></script>    
- 
-    
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
 </body>
 
 </html>

@@ -18,239 +18,185 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>
-        <?= $domainTitle ?> — Экспертный консалтинг и стратегии роста
+        <?= $domainTitle ?> — Карьерный апгрейд и стратегии роста
     </title>
-<link rel="icon"
-    href="data:image/svg+xml,%3Csvg width='32' height='32' viewBox='0 0 32 32' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cdefs%3E%3ClinearGradient id='grad' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%23635BFF;stop-opacity:1' /%3E%3Cstop offset='100%25' style='stop-color:%230A2540;stop-opacity:1' /%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M4 16H9L12 6L18 26L21 16H28' stroke='url(%23grad)' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='28' cy='16' r='3' fill='%23635BFF' /%3E%3C/svg%3E"
-    type="image/svg+xml">
+
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect x='20' y='20' width='60' height='60' rx='10' fill='%23EF233C'/><path d='M35 65 L50 35 L65 65' stroke='white' stroke-width='6' fill='none'/></svg>">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Manrope:wght@500;800&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Syne:wght@700;800&display=swap"
         rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
-    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
     <link rel="stylesheet" href="style.css">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 
 <body>
 
-    <header class="header">
-        <div class="container header__container">
-            <a href="./#hero" class="logo">
-                <span class="logo__icon"></span>
-                <span class="logo__text">
-                    <?= $domainTitle ?>
-                </span>
-            </a>
-
+    <header class="header" id="header">
+        <div class="container">
             <nav class="nav">
-                <ul class="nav__list">
-                    <li><a href="./#hero" class="nav__link">Главная</a></li>
-                    <li><a href="./#strategies" class="nav__link">Стратегии</a></li>
-                    <li><a href="./#expertise" class="nav__link">Экспертиза</a></li>
-                    <li><a href="./#insights" class="nav__link">Инсайты</a></li>
-                    <li><a href="./#reviews" class="nav__link">Отзывы</a></li>
+                <a href="./#hero" class="logo">
+                    <span class="logo__dot"></span>
+                    <?= $domainTitle ?>
+                </a>
+
+                <ul class="menu">
+                    <li><a href="./#hero" class="menu__link">Главная</a></li>
+                    <li><a href="./#strategy" class="menu__link">Стратегия</a></li>
+                    <li><a href="./#services" class="menu__link">Услуги</a></li>
+                    <li><a href="./#reviews" class="menu__link">Отзывы</a></li>
+                    <li><a href="./#blog" class="menu__link">Блог</a></li>
                 </ul>
+
+                <a href="./#contact" class="btn btn--header">
+                    <span>Связаться</span>
+                    <i data-lucide="arrow-up-right"></i>
+                </a>
+
+                <button class="burger" aria-label="Menu">
+                    <span></span>
+                </button>
             </nav>
-
-            <a href="./#contact" class="btn btn--outline header__cta">Связаться</a>
-
-            <button class="burger" aria-label="Menu">
-                <span></span>
-            </button>
         </div>
     </header>
 
 <main>
     <section class="pages">
         <div class="container">
-            <h1>Политика касаемо обработки персональных данных</h1>
+            <h1 data-aos="fade-up">Политика обработки персональных данных</h1>
 
-            <h2>1. Общие положения</h2>
-            <p>
+            <h2 data-aos="fade-up">1. Общие положения</h2>
+            <p data-aos="fade-up">
                 Настоящая политика обработки персональных данных (далее —
-                «Политика») определяет порядок и условия обработки персональных
-                данных, предпринимаемые платформой <strong><?= $domainTitle ?></strong> (далее — «Оператор»), и
-                устанавливает меры по обеспечению безопасности этих данных.
+                «Политика») определяет порядок и условия обработки данных, предпринимаемые платформой 
+                <strong><?= $domainTitle ?></strong> (далее — «Оператор»), и
+                устанавливает меры по обеспечению безопасности этих данных в соответствии с международными стандартами и <strong>UK GDPR</strong>.
             </p>
-            <p>
-                1.1. Важнейшей целью и условием осуществления своей деятельности
-                Оператор считает соблюдение прав и свобод человека и гражданина при
-                обработке его персональных данных, в том числе защиты прав на
-                неприкосновенность частной жизни, личную и семейную тайну.
+            <p data-aos="fade-up">
+                1.1. Важнейшей целью Оператора является соблюдение прав и свобод человека при
+                обработке его персональных данных, включая защиту права на неприкосновенность частной жизни в процессе предоставления экспертной поддержки на всех этапах карьеры.
             </p>
-            <p>
+            <p data-aos="fade-up">
                 1.2. Настоящая Политика применяется ко всей информации, которую
                 Оператор может получить о посетителях (далее — «Пользователи»)
                 веб-сайта <strong><?= $fullDomain ?></strong>.
             </p>
 
-            <h2>2. Основные понятия, используемые в Политике</h2>
-            <ul>
+            <h2 data-aos="fade-up">2. Основные понятия</h2>
+            <ul data-aos="fade-up">
                 <li>
-                    <strong>Веб-сайт</strong> — совокупность графических и
-                    информационных материалов, а также программ для ЭВМ и баз данных,
-                    обеспечивающих их доступность в сети интернет по сетевому адресу
-                    <strong><?= $fullDomain ?></strong>.
+                    <strong>Веб-сайт</strong> — цифровая инфраструктура <strong><?= $fullDomain ?></strong>, обеспечивающая доступ к консалтинговым услугам.
                 </li>
-                <li><strong>Пользователь</strong> — любой посетитель веб-сайта.</li>
+                <li><strong>Пользователь</strong> — любой посетитель, стремящийся к технологиям нового поколения и профессиональному росту.</li>
                 <li>
-                    <strong>Персональные данные</strong> — любая информация,
-                    относящаяся прямо или косвенно к определенному или определяемому
-                    Пользователю веб-сайта.
+                    <strong>Персональные данные</strong> — любая информация, позволяющая идентифицировать личность для разработки индивидуальной стратегии роста.
                 </li>
                 <li>
-                    <strong>Обработка персональных данных</strong> — любое действие
-                    (операция) или совокупность действий (операций), совершаемых с
-                    использованием средств автоматизации или без использования таких
-                    средств с персональными данными.
-                </li>
-                <li>
-                    <strong>Безопасность персональных данных</strong> — защищенность
-                    персональных данных от неправомерного или случайного доступа к
-                    ним, уничтожения, изменения или блокирования.
-                </li>
-                <li>
-                    <strong>Согласие</strong> — добровольное, информированное и
-                    сознательное выражение воли Пользователя на обработку его
-                    персональных данных.
+                    <strong>Обработка персональных данных</strong> — любые действия с данными, совершаемые для реализации функций платформы и AI-инструментов.
                 </li>
             </ul>
 
-            <h2>3. Данные, которые мы обрабатываем</h2>
-            <p>Оператор может обрабатывать следующие категории данных:</p>
-            <ul>
+            <h2 data-aos="fade-up">3. Категории обрабатываемых данных</h2>
+            <p data-aos="fade-up">Оператор может обрабатывать следующие данные:</p>
+            <ul data-aos="fade-up">
                 <li>
-                    <strong>Персональные данные, предоставляемые Пользователем:</strong>
+                    <strong>Данные, предоставляемые Пользователем:</strong>
                     <ul>
                         <li>Фамилия, имя, отчество;</li>
-                        <li>Адрес электронной почты (Email);</li>
-                        <li>Номера телефонов (валидация по стандартам Германии).</li>
+                        <li>Адрес электронной почты;</li>
+                        <li>Номера телефонов (валидация по стандартам <strong>Великобритании</strong>).</li>
                     </ul>
                 </li>
                 <li>
-                    <strong>Данные, собираемые автоматически:</strong>
+                    <strong>Технические данные:</strong>
                     <ul>
                         <li>
-                            Также на сайте происходит сбор и обработка обезличенных данных
-                            о посетителях (в т.ч. файлов «cookie») с помощью сервисов
-                            интернет-статистики (Google Аналитика и других). Эти данные включают 
-                            IP-адрес, тип браузера и время доступа.
+                            Сбор обезличенных данных (в т.ч. «cookie») для анализа эффективности методологий карьерного роста через Google Аналитику.
                         </li>
                     </ul>
                 </li>
             </ul>
-            <p>
-                Вышеперечисленные данные далее по тексту Политики <strong><?= $domainTitle ?></strong> объединены общим
-                понятием Персональные данные.
+
+            <h2 data-aos="fade-up">4. Цели обработки данных</h2>
+            <ul data-aos="fade-up">
+                <li>Предоставление доступа к решениям, которые меняют правила игры в карьере.</li>
+                <li>Установление обратной связи для проведения бесплатных консультаций по всем вопросам.</li>
+                <li>Информирование о новых практиках, применимых уже сегодня, через email-рассылки.</li>
+                <li>Оптимизация работы платформы на базе инновационных технологий.</li>
+            </ul>
+
+            <h2 data-aos="fade-up">5. Правовые основания</h2>
+            <p data-aos="fade-up">
+                Обработка данных на сайте <strong><?= $domainTitle ?></strong> осуществляется на основании:
             </p>
+            <ul data-aos="fade-up">
+                <li>Добровольного согласия Пользователя при заполнении форм регистрации или запроса деталей.</li>
+                <li>Настроек браузера Пользователя, позволяющих использовать файлы «cookie».</li>
+            </ul>
 
-            <h2>4. Цели обработки персональных данных</h2>
-            <ul>
+            <h2 data-aos="fade-up">6. Безопасность и хранение</h2>
+            <ul data-aos="fade-up">
                 <li>
-                    Идентификация Пользователя для предоставления доступа к сервисам
-                    консалтинговой платформы.
+                    Оператор применяет передовую цифровую инфраструктуру для защиты данных от неправомерного доступа.
                 </li>
                 <li>
-                    Установление с Пользователем обратной связи, включая направление
-                    уведомлений, запросов, касающихся использования сайта, обработку
-                    запросов и заявок.
+                    Данные Пользователя не передаются третьим лицам, за исключением случаев исполнения договоров на услуги в Великобритании и ЕС.
                 </li>
                 <li>
-                    Заключение и исполнение договоров на экспертные услуги в ЕС.
-                </li>
-                <li>
-                    Информирование Пользователя посредством отправки электронных писем. 
-                    Пользователь всегда может отказаться от рассылок, направив
-                    Оператору письмо на адрес
-                    <a href="mailto:hello@<?= $fullDomain ?>">hello@<?= $fullDomain ?></a>
-                    с пометкой «Отказ от уведомлений».
-                </li>
-                <li>
-                    Улучшение качества работы сайта и аналитика его использования.
+                    Вы можете в любой момент отозвать согласие, направив запрос на 
+                    <a href="mailto:support@<?= $fullDomain ?>" class="contact-link">support@<?= $fullDomain ?></a>.
                 </li>
             </ul>
 
-            <h2>5. Правовые основания обработки персональных данных</h2>
-            <p>
-                Оператор обрабатывает персональные данные Пользователя только на
-                законных основаниях:
+            <h2 data-aos="fade-up">7. Заключительные положения</h2>
+            <p data-aos="fade-up">
+                Актуальная версия Политики доступна на сайте <strong><?= $fullDomain ?></strong>. Оператор оставляет за собой право обновлять документ для отражения изменений в инновационных технологиях защиты данных.
             </p>
-            <ul>
-                <li>
-                    При наличии добровольного согласия Пользователя, выраженного 
-                    путем заполнения форм на сайте <strong><?= $domainTitle ?></strong>.
-                </li>
-                <li>
-                    При условии, что сохранение файлов «cookie» разрешено в настройках браузера.
-                </li>
-            </ul>
-
-            <h2>6. Порядок сбора, хранения и безопасности данных</h2>
-            <ul>
-                <li>
-                    Оператор принимает все возможные правовые, организационные и технические меры для
-                    защиты данных от неправомерного доступа в соответствии с нормами GDPR.
-                </li>
-                <li>
-                    Персональные данные Пользователя никогда не будут переданы третьим лицам, 
-                    за исключением случаев, предусмотренных законодательством.
-                </li>
-                <li>
-                    Срок обработки персональных данных является неограниченным.
-                    Пользователь может в любой момент отозвать свое согласие, направив 
-                    Оператору уведомление на email 
-                    <a href="mailto:hello@<?= $fullDomain ?>">hello@<?= $fullDomain ?></a>.
-                </li>
-            </ul>
-
-            <h2>7. Заключительные положения</h2>
-            <ul>
-                <li>
-                    Пользователь может получить разъяснения по любым вопросам, обратившись к 
-                    Оператору по электронной почте 
-                    <a href="mailto:hello@<?= $fullDomain ?>">hello@<?= $fullDomain ?></a>.
-                </li>
-                <li>
-                    Актуальная версия Политики <strong><?= $domainTitle ?></strong> находится в свободном 
-                    доступе на сайте <strong><?= $fullDomain ?></strong>.
-                </li>
-            </ul>
+            
+            <div class="pages-footer" style="margin-top: 50px; padding-top: 30px; border-top: 1px solid rgba(0,0,0,0.05);" data-aos="fade-in">
+                <p style="font-size: 0.9rem; opacity: 0.7;">
+                    Контролер данных: <?= $domainTitle ?> Team<br>
+                    10 Margaret St, London, W1W 8RL, United Kingdom
+                </p>
+            </div>
         </div>
     </section>
 </main>
 
 
 
-
-     <footer class="footer">
-        <div class="container footer__grid">
-            <div class="footer__col">
-                <a href="./#hero" class="logo footer__logo">
-                    <span class="logo__icon"></span>
-                    <span class="logo__text">
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col">
+                    <a href="./#hero" class="logo logo--footer">
+                        <span class="logo__dot"></span>
                         <?= $domainTitle ?>
-                    </span>
-                </a>
-                <p class="footer__description">Технологии нового поколения для вашего бизнеса. Переосмыслите подход к
-                    развитию вместе с экспертной поддержкой.</p>
-            </div>
+                    </a>
+                    <p class="footer__text">
+                        Технологии нового поколения для вашего профессионального роста. Решения, которые меняют правила
+                        игры в вашей карьере.
+                    </p>
+                </div>
 
-            <div class="footer__col">
-                <h4 class="footer__title">Навигация</h4>
-                <ul class="footer__links">
-                    <li><a href="./#hero">Главная</a></li>
-                    <li><a href="./#strategies">Стратегии</a></li>
-                    <li><a href="./#expertise">Экспертиза</a></li>
-                    <li><a href="./#insights">Инсайты</a></li>
-                </ul>
-            </div>
+                <div class="footer__col">
+                    <h4 class="footer__title">Навигация</h4>
+                    <ul class="footer__links">
+                        <li><a href="./#strategy">Стратегия</a></li>
+                        <li><a href="./#services">Услуги</a></li>
+                        <li><a href="./#reviews">Отзывы</a></li>
+                        <li><a href="./#blog">Блог</a></li>
+                    </ul>
+                </div>
 
-            <div class="footer__col">
-                <h4 class="footer__title">Документы</h4>
-                <ul class="footer__links">
+                <div class="footer__col">
+                    <h4 class="footer__title">Документы</h4>
+                    <ul class="footer__links">
                     <li><a href="./privacy.php">Privacy Policy</a></li>
                     <li><a href="./cookies.php">Cookie Policy</a></li>
                     <li><a href="./terms.php">Terms of Service</a></li>
@@ -258,51 +204,60 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
                     <li><a href="./disclaimer.php">Disclaimer</a></li>
                     <li><a href="./contact.php">Contact Us</a></li>
                     <li><a href="./personal-data-policy.php">Data Policy</a></li>
-                </ul>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <h4 class="footer__title">Контакты</h4>
+                    <ul class="footer__contact">
+                        <li>
+                            <i data-lucide="phone"></i>
+                            <a href="tel:+442066173059">+44 20 6617 3059</a>
+                        </li>
+                        <li>
+                            <i data-lucide="mail"></i>
+                            <a href="mailto:hello@<?= $fullDomain ?>">hello@
+                                <?= $fullDomain ?>
+                            </a>
+                        </li>
+                        <li>
+                            <i data-lucide="map-pin"></i>
+                            <span>10 Margaret St, London, W1W 8RL, UK</span>
+                        </li>
+                    </ul>
+                </div>
             </div>
 
-            <div class="footer__col">
-                <h4 class="footer__title">Контакты</h4>
-                <ul class="footer__contact">
-                    <li><i data-lucide="phone" class="icon-sm"></i> +390697639457</li>
-                    <li><i data-lucide="mail" class="icon-sm"></i> hello@
-                        <?= $fullDomain ?>
-                    </li>
-                    <li><i data-lucide="map-pin" class="icon-sm"></i> Kurfürstendamm 21, 10719 Berlin, Germany</li>
-                </ul>
+            <div class="footer__bottom">
+                <p>&copy; 2026
+                    <?= $domainTitle ?>. Все права защищены. Платформа уже доступна в Европе.
+                </p>
             </div>
-        </div>
-        <div class="container footer__bottom">
-            <p>&copy; 2026
-                <?= $domainTitle ?>. Все права защищены. Предложение активно только в странах ЕС.
-            </p>
         </div>
     </footer>
-<div class="mobile-menu">
-    <button class="mobile-menu__close"><i data-lucide="x"></i></button>
-    <ul class="mobile-menu__list">
-        <li><a href="./#hero" class="mobile-menu__link">Главная</a></li>
-        <li><a href="./#strategies" class="mobile-menu__link">Стратегии</a></li>
-        <li><a href="./#expertise" class="mobile-menu__link">Экспертиза</a></li>
-        <li><a href="./#insights" class="mobile-menu__link">Инсайты</a></li>
-        <li><a href="./#reviews" class="mobile-menu__link">Отзывы</a></li>
-        <li><a href="./#contact" class="btn btn--primary">Связаться</a></li>
-    </ul>
+<div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu__inner">
+        <ul class="mobile-menu__list">
+            <li><a href="./#hero" class="mobile-menu__link">Главная</a></li>
+            <li><a href="./#strategy" class="mobile-menu__link">Стратегия</a></li>
+            <li><a href="./#services" class="mobile-menu__link">Услуги</a></li>
+            <li><a href="./#reviews" class="mobile-menu__link">Отзывы</a></li>
+            <li><a href="./#blog" class="mobile-menu__link">Блог</a></li>
+            <li><a href="./#contact" class="mobile-menu__link mobile-menu__link--btn">Связаться</a></li>
+        </ul>
+    </div>
 </div>
 
-<div id="cookie-popup" class="cookie-popup">
+<div class="cookie-popup" id="cookie-popup">
     <div class="cookie-popup__content">
         <p>Этот сайт использует cookies для улучшения работы. Подробнее — в нашей <a href="./cookies.php">Cookie
                 политике</a>.</p>
-        <button id="cookie-accept" class="btn btn--accent-sm">Принять</button>
+        <button class="btn btn--primary btn--sm" id="cookie-accept">Принять</button>
     </div>
 </div>
-<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-    <script type="module" src="script.js"></script>    
- 
-    
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
 </body>
 
 </html>
